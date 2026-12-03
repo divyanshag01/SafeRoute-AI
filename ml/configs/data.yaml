@@ -1,0 +1,8 @@
+# Colab layout used for training (dataset unzipped to /content/dataset)
+path: /content/dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pothole']

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data and run outputs (datasets are large; get them from Roboflow, see data/README.md)
+data/*
+!data/README.md
+runs/
+result.jpg
+*.zip
+
+# Model weights: ignore by default, but keep our small versioned weights
+*.pt
+!ml/weights/*.pt
+
+# Node
+node_modules/
+.ipynb_checkpoints/
