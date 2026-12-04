@@ -24,3 +24,5 @@ result.jpg
 # Node
 node_modules/
 .ipynb_checkpoints/
+
+.idea/
